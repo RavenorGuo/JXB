@@ -1,0 +1,12 @@
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+sg90ctrl\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+sg90ctrl\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+sg90ctrl\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+sg90ctrl\list.o: ../Core/Inc/FreeRTOSConfig.h
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+sg90ctrl\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
